@@ -159,7 +159,3 @@ Politeknik Negeri Sriwijaya
 
 Internet of Things and Cloud Computing Laboratory  
 National Formosa University (NFU), Taiwan
-
-## License
-
-This project is intended for educational, research, and academic purposes.
