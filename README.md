@@ -149,17 +149,17 @@ Features:
 ### Monitoring Platform
 - Web Dashboard
 
-## 👩‍💻 Author
+## Author
 
 **Putri Nadhiyah Salsabila**  
 Computer Engineering Student  
 Politeknik Negeri Sriwijaya
 
-## 🏫 Research Location
+## Research Location
 
 Internet of Things and Cloud Computing Laboratory  
 National Formosa University (NFU), Taiwan
 
-## 📄 License
+## License
 
 This project is intended for educational, research, and academic purposes.
